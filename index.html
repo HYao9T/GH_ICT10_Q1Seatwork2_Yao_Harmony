@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Q1: SW#2</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+
+    <!-- style -->
+    <style>
+         body {
+        background-color: #987554;
+        font-family: monospace;
+        color: #5a4939;
+        }
+
+    #shop{
+        text-align: center;
+        width: 450px;
+        margin: auto;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color: beige;
+        margin-bottom: 10px;
+    }
+
+    #shop img{
+        width: 150px;
+        text-align: center;
+
+    }
+
+    h2{
+        font-family: monospace;
+    }
+
+    h1{
+        font-family: monospace;
+    }
+
+    #menu #menu-table{
+        background-color: #e9ecbe;
+        width: 60%;
+        padding: 10px;
+        margin: 0 auto; 
+        border-radius: 10px;
+        text-align: left;
+    }
+
+    #allergens{
+        background-color: #bb352b;
+        width: 60%;
+        margin: 0 auto; 
+        text-align: center;
+        font-style: italic;
+        color: #e9ecbe;
+        border-radius: 10px;
+        padding: 10px;
+        margin-top: 10px;
+        font-size: small;
+    }
+
+    #hours{
+        background-color: #759dca;
+        color: beige;
+        width: 30%;
+        margin: 0 auto; 
+        text-align: center;
+        margin-top: 30px;
+        border-radius: 30px;
+    }
+
+    #bye{
+        width: 400px;
+        margin: auto;
+    }
+
+    #tax{
+        font-size: small;
+        font-style: italic;
+    }
+    
+    #details{
+        color: #759dca;
+        font-display: underline;
+    }
+
+    #name{
+        font-size: 30px
+    }
+
+    #bye{
+        margin: 0 auto;
+        width: 250px;
+        margin-top: 20px
+    }
+      #bye img{
+        width: 250px;
+        margin: 0 auto;
+    }
+    </style>
+</head>
+
+<!-- body -->
+<body>
+    <!-- contains: shop name, owner, logo, and year established -->
+    <div id="shop"> 
+        <img src="sbclub.png" alt="club">
+            <div id="name"></div>
+            <div id="details"></div>
+            <div id="tax"></div>
+    </div>
+
+    <!-- contains: product names, price list, best sellers -->
+
+    <div id="menu">
+        <table id="menu-table">
+            <tr>
+                <th>Menu</th>
+                <th>Prices</th>
+            </tr>
+            <tr>
+                <td id="desserts"></td>
+                <td id="price"></td>
+            </tr>
+        </table>
+        </div>
+    
+        <div id="allergens"></div>
+
+    <!-- contains: delivery & dine-in hours,  -->
+    <div id="hours"></div>
+
+    <div id="bye"><img src="sbye.png" alt="bye"></div>
+
+    <py-script src="main.py"></py-script>
+</body>
+
+</html>
